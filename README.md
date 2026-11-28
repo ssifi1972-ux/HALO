@@ -25,3 +25,10 @@ A visual journey through the Algerian Sahara, oasis and halo light.
 
 ## 👤 Author
 **ssifi1972-ux** - khenchela, Algeria
+
+    The Poem
+
+My steps got lost in the vast desert, and the barren land embraces the mirage
+And the gentle howdah moves on, while the stars escort the clouds
+O caravan of the sands, O pulse of the endless deserts and valleys
+In you the Halo dwells, and in you melts the passionate love and torment
